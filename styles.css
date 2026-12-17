@@ -300,3 +300,32 @@ legend + *{clear:both}
 .card{overflow:hidden}
 .card__img{margin:-30px -28px 22px; width:calc(100% + 56px); max-width:none; aspect-ratio:16/9; object-fit:cover}
 .card--main .card__img{margin:-30px -28px 22px}
+
+/* Raised surfaces and launch offer */
+.facts{gap:10px}
+.facts li{padding:10px 13px; border:1px solid var(--line); border-radius:12px; background:var(--paper); box-shadow:0 3px 10px rgba(43,33,24,.08)}
+.card,.promises article{box-shadow:0 4px 16px rgba(43,33,24,.09)}
+.card--main{box-shadow:0 8px 26px rgba(43,33,24,.13)}
+.promo{display:grid; grid-template-columns:1.55fr 1fr; margin-top:-24px; margin-bottom:56px; overflow:hidden; background:var(--paper); border:1px solid var(--line); border-radius:var(--r-lg); box-shadow:0 8px 26px rgba(43,33,24,.12)}
+.promo__copy{padding:clamp(22px,4vw,48px)}
+.promo__eyebrow{display:inline-block; margin-bottom:10px; padding:4px 11px; border-radius:999px; background:#F3D9D2; color:var(--terra-d); font-size:.8rem; font-weight:700}
+.promo h2{color:var(--ink); text-wrap:pretty}
+.promo h2 span{color:var(--terra)}
+.promo p{margin:10px 0 12px; color:var(--ink2)}
+.promo__link{display:inline-block; color:var(--terra-d); font-weight:700; text-underline-offset:4px}
+.promo small{display:block; margin-top:10px; color:var(--muted)}
+.promo__image{position:relative; min-height:200px}
+.promo__image img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
+.promo__discount{position:absolute; top:14px; right:14px; padding:6px 12px; border-radius:999px; background:var(--terra-d); color:white; font-weight:800}
+.contact-card{padding:14px 16px; border:1px solid #625143; border-radius:var(--r); background:#392C21; box-shadow:0 4px 14px rgba(0,0,0,.2); overflow-wrap:anywhere}
+.contact-card__tag{margin-left:4px; padding:2px 6px; border-radius:5px; background:var(--cream); color:var(--ink); font-size:.72rem}
+.contact-card__note{margin-top:7px; font-size:.81rem}
+@media (max-width:680px){
+  .promo{grid-template-columns:1fr; margin-bottom:40px}
+  .promo__image{min-height:0; aspect-ratio:16/8}
+}
+@media (prefers-reduced-motion:no-preference){
+  .has-revealed{animation:appear .5s ease-out}
+  .has-revealed:focus-within,.has-revealed:target{animation:none}
+  @keyframes appear{from{opacity:.35}to{opacity:1}}
+}

@@ -26,6 +26,7 @@
       <a href="#how">Как это работает</a>
       <a href="#delivery">Доставка</a>
       <a href="#faq">Вопросы</a>
+      <a href="#contacts">Контакты</a>
     </nav>
     <a href="#order" class="btn btn--sm" data-open-order>Заказать</a>
     <button class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
@@ -55,6 +56,20 @@
       <img src="img/hero.webp" alt="Семейный ужин: тушёная говядина с гречкой, запечённые овощи, салат и контейнеры с готовыми блюдами" width="1238" height="929" fetchpriority="high">
       <figcaption class="badge"><b>+2…+6 °C</b> везём в термосумке с хладагентом</figcaption>
     </figure>
+  </div>
+</section>
+
+<section class="promo wrap" id="promo" aria-labelledby="promo-title">
+  <div class="promo__copy">
+    <span class="promo__eyebrow">Акция к запуску</span>
+    <h2 id="promo-title">Первое блюдо со скидкой <span>20%</span></h2>
+    <p>Начните ужин с тыквенного супа-пюре со сливками и тыквенными семечками.</p>
+    <a class="promo__link" href="#promo-dish">Посмотреть блюдо <span aria-hidden="true">↓</span></a>
+    <small>Демо-предложение. Скидка на суп, не на весь набор.</small>
+  </div>
+  <div class="promo__image">
+    <img src="img/soup.webp" alt="Тыквенный суп-пюре с семечками" width="1238" height="929">
+    <span class="promo__discount" aria-hidden="true">−20%</span>
   </div>
 </section>
 
@@ -201,9 +216,9 @@
         <img src="img/stew.webp" alt="Рагу из говядины с картофелем и морковью" width="1238" height="929">
         <div class="dish__body"><span class="chip chip--long">до 72 ч</span><h3>Говядина, тушённая с овощами</h3><p>Рагу с картофелем и морковью. Подходит для второй волны.</p></div>
       </article>
-      <article class="dish">
+      <article class="dish" id="promo-dish">
         <img src="img/soup.webp" alt="Тыквенный суп-пюре" width="1238" height="929">
-        <div class="dish__body"><span class="chip chip--long">до 72 ч</span><h3>Тыквенный суп-пюре</h3><p>Нежный суп со сливками и семечками. Разогреть 3 минуты.</p></div>
+        <div class="dish__body"><span class="chip chip--long">до 72 ч</span> <span class="chip chip--short">Акция −20%</span><h3>Тыквенный суп-пюре</h3><p>Нежный суп со сливками и семечками. Разогреть 3 минуты.</p></div>
       </article>
       <article class="dish">
         <img src="img/veg.webp" alt="Запечённые баклажаны, перец и кабачки в томатном соусе" width="1238" height="929">
@@ -341,15 +356,16 @@
 
 </main>
 
-<footer class="foot">
+<footer class="foot" id="contacts">
   <div class="wrap foot__in">
     <div>
       <a href="#top" class="brand brand--light"><span class="brand__dot" aria-hidden="true"></span><span>Обед вовремя</span></a>
       <p>Готовые ужины на 2–5 дней с доставкой по Ростову-на-Дону.</p>
     </div>
-    <div>
-      <h4>Заказ</h4>
-      <p>Сайт, Telegram, WhatsApp, телефон<br>Поддержка: 10:00–21:00<br>Вне рабочего времени ответим до 10:00</p>
+    <div class="contact-card">
+      <h4>Контакты <span class="contact-card__tag">Демо</span></h4>
+      <p>+7 (000) 000-00-00<br>hello@obed-vovremya.example<br>Поддержка: 10:00–21:00</p>
+      <p class="contact-card__note">Пример оформления. Контакты не действуют.</p>
     </div>
     <div>
       <h4>Доставка</h4>
@@ -452,7 +468,7 @@
       <!-- done -->
       <div class="step done" data-step="6">
         <div class="done__mark" aria-hidden="true">✓</div>
-        <h3>Заказ принят</h3>
+        <h3>Демо-заказ собран</h3>
         <p id="doneText"></p>
         <div class="summary" id="doneSummary"></div>
         <button type="button" class="btn btn--block" data-close-order>Готово</button>

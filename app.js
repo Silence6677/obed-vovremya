@@ -41,6 +41,20 @@
   });
   $$(".nav a").forEach(function (a) { a.addEventListener("click", function () { nav.classList.remove("is-open"); burger.setAttribute("aria-expanded", "false"); }); });
 
+  // Blocks stay visible without JS or when reduced motion is enabled.
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    var reveal = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("has-revealed");
+        reveal.unobserve(entry.target);
+      });
+    }, { threshold: 0.12 });
+    $$(".promo, .value__grid article, .cards .card, .menu .dish, .steps li, .promises article, .contact-card").forEach(function (block) {
+      reveal.observe(block);
+    });
+  }
+
   // ---------- Карточки наборов: переключатель числа человек ----------
   var cardPersons = 2;
   function renderCards() {
@@ -218,8 +232,13 @@
       rows.push(["Адрес", addr], ["Телефон", $("#phone").value], ["Оплата", $('input[name="pay"]:checked').value]);
       if ($("#hasAllergy").checked && $("#allergy").value) rows.push(["Исключить", $("#allergy").value]);
     }
-    rows.push(["Итого", "<b>" + rub(c.total) + "</b>"]);
-    return rows.map(function (r) { return "<div><span>" + r[0] + "</span><b>" + r[1] + "</b></div>"; }).join("");
+    rows.push(["Итого", rub(c.total)]);
+    var escapeText = function (value) {
+      return String(value).replace(/[&<>]/g, function (ch) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[ch];
+      });
+    };
+    return rows.map(function (r) { return "<div><span>" + escapeText(r[0]) + "</span><b>" + escapeText(r[1]) + "</b></div>"; }).join("");
   }
 
   function renderAll() {
@@ -275,7 +294,7 @@
     // оформление
     var c = calc();
     var num = "ОВ-" + String(Date.now()).slice(-6);
-    $("#doneText").textContent = "Номер заказа " + num + ". Менеджер подтвердит заказ в течение 15 минут в рабочее время (10:00–21:00), вне его — до 10:00 следующего дня.";
+    $("#doneText").textContent = "Пример номера: " + num + ". Заказ не отправлен, оплата не списана.";
     $("#doneSummary").innerHTML = summaryHTML(c, true);
     ORDERS.push({ num: num, plan: state.plan, persons: c.persons, total: c.total, day: state.day.toISOString(), slot: state.slot, zone: state.zone });
     // Здесь можно отправить заказ в Telegram-бот или сервис форм (fetch на ваш обработчик).
