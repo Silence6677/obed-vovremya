@@ -21,6 +21,7 @@
     soup: { name: "Тыквенный суп-пюре", group: "long", img: "img/soup.webp" },
     veg: { name: "Запечённые овощи в томатном соусе", group: "long", img: "img/veg.webp" }
   };
+  var ORDERS = [];
   var GROUP_LABEL = { short: "до 24 ч", mid: "до 48 ч", long: "до 72 ч" };
   var WEEK_MENU = ["fish", "chicken", "stew", "soup", "veg"]; // ужины 1–5
   var WD = ["Вс", "Пн", "Вт", "Ср", "Чт", "Пт", "Сб"];
@@ -276,11 +277,8 @@
     var num = "ОВ-" + String(Date.now()).slice(-6);
     $("#doneText").textContent = "Номер заказа " + num + ". Менеджер подтвердит заказ в течение 15 минут в рабочее время (10:00–21:00), вне его — до 10:00 следующего дня.";
     $("#doneSummary").innerHTML = summaryHTML(c, true);
-    try {
-      var list = JSON.parse(localStorage.getItem("obed_orders") || "[]");
-      list.push({ num: num, plan: state.plan, persons: c.persons, total: c.total, day: state.day.toISOString(), slot: state.slot, zone: state.zone, created: new Date().toISOString() });
-      localStorage.setItem("obed_orders", JSON.stringify(list));
-    } catch (e) { /* хранилище недоступно */ }
+    ORDERS.push({ num: num, plan: state.plan, persons: c.persons, total: c.total, day: state.day.toISOString(), slot: state.slot, zone: state.zone });
+    // Здесь можно отправить заказ в Telegram-бот или сервис форм (fetch на ваш обработчик).
     state.step = 6; renderAll();
   });
   $("#back").addEventListener("click", function () { if (state.step > 1) { state.step--; renderAll(); } });
