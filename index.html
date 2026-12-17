@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Обед вовремя — готовые ужины на 2–5 дней с доставкой в Ростове-на-Дону</title>
+<meta name="description" content="Один заказ — ужины на 2–3 дня. Готовые домашние ужины для пары и семьи с вечерней доставкой по Ростову-на-Дону.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23A8442F'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23F7F1E8' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a href="#top" class="brand" aria-label="Обед вовремя — на главную">
+      <span class="brand__dot" aria-hidden="true"></span>
+      <span>Обед вовремя</span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#sets">Наборы</a>
+      <a href="#menu">Меню</a>
+      <a href="#how">Как это работает</a>
+      <a href="#delivery">Доставка</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <a href="#order" class="btn btn--sm" data-open-order>Заказать</a>
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <p class="eyebrow">Ростов-на-Дону · ужины для пары и семьи</p>
+      <h1>Один заказ — ужины на&nbsp;2–3&nbsp;дня</h1>
+      <p class="lead">Вкусно, свежо, доставим вечером, когда вы дома. Не нужно думать, что приготовить, ехать за продуктами и стоять у плиты после работы.</p>
+      <div class="hero__cta">
+        <a href="#order" class="btn" data-open-order>Собрать набор</a>
+        <a href="#sets" class="btn btn--ghost">Посмотреть цены</a>
+      </div>
+      <ul class="facts">
+        <li><b>от 350 ₽</b><span>за порцию</span></li>
+        <li><b>18:00–22:00</b><span>вечерние окна по 2 часа</span></li>
+        <li><b>вт–сб</b><span>дни доставки</span></li>
+      </ul>
+    </div>
+    <figure class="hero__img">
+      <img src="img/hero.webp" alt="Семейный ужин: тушёная говядина с гречкой, запечённые овощи, салат и контейнеры с готовыми блюдами" width="1238" height="929" fetchpriority="high">
+      <figcaption class="badge"><b>+2…+6 °C</b> везём в термосумке с хладагентом</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- VALUE -->
+<section class="band">
+  <div class="wrap value">
+    <h2 class="value__title">Мы продаём не просто еду, а&nbsp;освобождённый вечер</h2>
+    <div class="value__grid">
+      <article>
+        <span class="num">01</span>
+        <h3>Меню уже продумано</h3>
+        <p>Ужины на несколько дней вперёд в одном заказе. «Один раз заказал — неделя закрыта».</p>
+      </article>
+      <article>
+        <span class="num">02</span>
+        <h3>Понятная цена за порцию</h3>
+        <p>Цена за порцию и итоговая сумма видны сразу, до оформления. Без скрытых доплат.</p>
+      </article>
+      <article>
+        <span class="num">03</span>
+        <h3>Свежесть важнее удобства</h3>
+        <p>На пять ужинов приезжаем дважды, чтобы четвёртый и пятый были такими же свежими, как первый.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SETS -->
+<section class="section" id="sets">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Наборы и цены</p>
+      <h2>Выберите, сколько дней закрыть</h2>
+      <p class="sub">Все наборы — готовые ужины в маркированных контейнерах. Порция — один ужин на одного человека.</p>
+    </div>
+
+    <div class="persons" role="radiogroup" aria-label="Сколько человек ужинает">
+      <span>Сколько человек ужинает:</span>
+      <button role="radio" aria-checked="true" data-persons="2">2</button>
+      <button role="radio" aria-checked="false" data-persons="3">3</button>
+      <button role="radio" aria-checked="false" data-persons="4">4</button>
+    </div>
+
+    <div class="cards">
+      <article class="card" data-plan="trial">
+        <p class="card__tag">Чтобы попробовать</p>
+        <h3>Пробный ужин</h3>
+        <p class="card__meta">2 ужина × 2 порции · 1 доставка</p>
+        <p class="price"><span data-price>1 400 ₽</span></p>
+        <p class="per"><span data-per>350 ₽</span> за порцию · доставка включена</p>
+        <ul class="ticks">
+          <li>Ужин в вечер доставки и на следующий день</li>
+          <li>Фиксированное меню недели</li>
+          <li>Замена блюда при аллергии</li>
+        </ul>
+        <p class="card__note" data-note>Набор рассчитан на 2 человек</p>
+        <button class="btn btn--ghost btn--block" data-order-plan="trial">Заказать</button>
+      </article>
+
+      <article class="card card--main" data-plan="d3">
+        <p class="card__tag card__tag--accent">Главный набор</p>
+        <h3>Неделя ужинов · 3&nbsp;дня</h3>
+        <p class="card__meta"><span data-portions>6</span> порций · 1 доставка</p>
+        <p class="price"><span data-price>2 300 ₽</span></p>
+        <p class="per"><span data-per>383 ₽</span> за порцию · доставка по тарифу зоны</p>
+        <ul class="ticks">
+          <li>Вечер доставки и ещё 2 дня</li>
+          <li>1 замена блюда из меню недели</li>
+          <li>Можно оформить подписку −5%</li>
+        </ul>
+        <p class="card__note">Бесплатная доставка от 3 000 ₽ в зоне A</p>
+        <button class="btn btn--block" data-order-plan="d3">Заказать</button>
+      </article>
+
+      <article class="card" data-plan="d5">
+        <p class="card__tag">Вся рабочая неделя</p>
+        <h3>Неделя ужинов · 5&nbsp;дней</h3>
+        <p class="card__meta"><span data-portions>10</span> порций · 2 доставки (3 + 2)</p>
+        <p class="price"><span data-price>4 500 ₽</span></p>
+        <p class="per"><span data-per>450 ₽</span> за порцию · обе доставки включены</p>
+        <ul class="ticks">
+          <li>Волна 1: 3 ужина, волна 2: 2 ужина на третий вечер</li>
+          <li>2 замены — по одной в каждой волне</li>
+          <li>Можно оформить подписку −5%</li>
+        </ul>
+        <p class="card__note">Состав второй волны можно изменить до 12:00 дня её доставки</p>
+        <button class="btn btn--ghost btn--block" data-order-plan="d5">Заказать</button>
+      </article>
+    </div>
+
+    <div class="sub-box">
+      <div>
+        <h3>Подписка «Каждую неделю»</h3>
+        <p>Тот же набор на 3 или 5 ужинов по графику: −5% к цене, закреплённый день (вторник или четверг) и окно доставки. Оплата за каждую неделю отдельно, пауза и отмена — в любой момент без штрафа.</p>
+      </div>
+      <p class="sub-box__hint">Предлагаем подписку после первого удачного заказа — сначала попробуйте.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FRESHNESS 3+2 -->
+<section class="section section--dark" id="fresh">
+  <div class="wrap fresh">
+    <div class="fresh__text">
+      <p class="eyebrow eyebrow--light">Почему две доставки</p>
+      <h2>Мы не привозим еду на пять дней вперёд</h2>
+      <p>Готовое блюдо хранится до 72 часов. Ужин на четвёртый день пришёлся бы на 79-й час после приготовления — поэтому на четвёртый и пятый ужины мы приезжаем ещё раз. Вторая доставка уже входит в цену набора.</p>
+      <ul class="fresh__list">
+        <li><b>Короткие блюда</b> (свежие салаты, омлеты) — только в первый вечер</li>
+        <li><b>Средние</b> (жареное мясо и птица, запечённая рыба) — ужины 1–3</li>
+        <li><b>Длинные</b> (рагу, супы-пюре, запечённые овощи) — в любой день, включая вторую волну</li>
+      </ul>
+    </div>
+    <div class="timeline" aria-label="Схема доставки набора на 5 ужинов">
+      <div class="tl-row">
+        <div class="tl-day"><span>Вт</span><i class="tl-dot tl-dot--truck"></i></div>
+        <div class="tl-day"><span>Ср</span><i class="tl-dot"></i></div>
+        <div class="tl-day"><span>Чт</span><i class="tl-dot tl-dot--truck"></i></div>
+        <div class="tl-day"><span>Пт</span><i class="tl-dot"></i></div>
+        <div class="tl-day"><span>Сб</span><i class="tl-dot"></i></div>
+      </div>
+      <div class="tl-waves">
+        <div class="wave wave--1">Волна 1 · ужины 1–3</div>
+        <div class="wave wave--2">Волна 2 · ужины 4–5</div>
+      </div>
+      <p class="tl-cap">Пример: доставка во вторник и четверг. Контейнеры волн помечены цветными наклейками «1–3» и «4–5».</p>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Меню недели</p>
+      <h2>Домашние блюда, которые хорошо переносят дорогу</h2>
+      <p class="sub">Пример меню. Меню недели публикуется заранее; срок годности каждого блюда подтверждает технолог.</p>
+    </div>
+    <div class="menu">
+      <article class="dish">
+        <img src="img/stew.webp" alt="Рагу из говядины с картофелем и морковью" loading="lazy" width="1238" height="929">
+        <div class="dish__body"><span class="chip chip--long">до 72 ч</span><h3>Говядина, тушённая с овощами</h3><p>Рагу с картофелем и морковью. Подходит для второй волны.</p></div>
+      </article>
+      <article class="dish">
+        <img src="img/soup.webp" alt="Тыквенный суп-пюре" loading="lazy" width="1238" height="929">
+        <div class="dish__body"><span class="chip chip--long">до 72 ч</span><h3>Тыквенный суп-пюре</h3><p>Нежный суп со сливками и семечками. Разогреть 3 минуты.</p></div>
+      </article>
+      <article class="dish">
+        <img src="img/veg.webp" alt="Запечённые баклажаны, перец и кабачки в томатном соусе" loading="lazy" width="1238" height="929">
+        <div class="dish__body"><span class="chip chip--long">до 72 ч</span><h3>Запечённые овощи в томатном соусе</h3><p>Баклажан, перец, кабачок. Подходит без мяса и без лактозы.</p></div>
+      </article>
+      <article class="dish">
+        <img src="img/chicken.webp" alt="Запечённое куриное бедро с булгуром" loading="lazy" width="1238" height="929">
+        <div class="dish__body"><span class="chip chip--mid">до 48 ч</span><h3>Куриное бедро с булгуром</h3><p>Запечённая курица и крупяной гарнир с зеленью.</p></div>
+      </article>
+      <article class="dish">
+        <img src="img/fish.webp" alt="Запечённая белая рыба с лимоном и овощами" loading="lazy" width="1238" height="929">
+        <div class="dish__body"><span class="chip chip--mid">до 48 ч</span><h3>Запечённая рыба с овощами</h3><p>Филе белой рыбы с лимоном. Для ужинов 1–3.</p></div>
+      </article>
+      <article class="dish">
+        <img src="img/salad.webp" alt="Салат из свежих огурцов, помидоров и зелени" loading="lazy" width="1238" height="929">
+        <div class="dish__body"><span class="chip chip--short">до 24 ч</span><h3>Салат из свежих овощей</h3><p>Огурцы, томаты, зелень. Только к первому ужину.</p></div>
+      </article>
+    </div>
+    <p class="menu__note">На каждом контейнере: название, состав, КБЖУ, вес, аллергены, дата и время изготовления, «употребить до», условия хранения и способ разогрева.</p>
+  </div>
+</section>
+
+<!-- HOW -->
+<section class="section section--cream" id="how">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Как это работает</p>
+      <h2>От заказа до ужина — пять шагов</h2>
+    </div>
+    <ol class="steps">
+      <li><b>Выберите набор</b><span>Формат и число порций — 2, 3 или 4. Сразу видна цена за порцию.</span></li>
+      <li><b>Посмотрите меню недели</b><span>Состав, КБЖУ и срок хранения. Замените блюдо, если нужно.</span></li>
+      <li><b>Выберите день и окно</b><span>Вторник–суббота, 18:00–20:00 или 20:00–22:00. Заказ — до 18:00 накануне.</span></li>
+      <li><b>Получите подтверждение</b><span>В течение 15 минут в рабочее время: состав, сумма, адрес и окно.</span></li>
+      <li><b>Ужинайте</b><span>Курьер предупредит за 15 минут. Набор проверим при вас — это займёт 5 минут.</span></li>
+    </ol>
+    <figure class="how__img">
+      <img src="img/pack.webp" alt="Термосумка с герметичными контейнерами и хладагентом" loading="lazy" width="1238" height="929">
+      <figcaption>Герметичные контейнеры, термосумка с хладагентом и карточка набора с порядком ужинов и инструкцией по разогреву.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- DELIVERY -->
+<section class="section" id="delivery">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Доставка</p>
+      <h2>Привезём вечером, когда вы дома</h2>
+      <p class="sub">Доставляем со вторника по субботу в два окна: 18:00–20:00 и 20:00–22:00. В воскресенье и понедельник мы закупаем продукты и готовим.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="zones">
+        <thead><tr><th>Зона</th><th>Районы</th><th>Доставка</th><th>Бесплатно от</th></tr></thead>
+        <tbody>
+          <tr><td><span class="zone">A</span></td><td>Кировский, Ленинский, Октябрьский (центр, Нахичевань, ЗЖМ)</td><td>199 ₽</td><td>3 000 ₽</td></tr>
+          <tr><td><span class="zone">B</span></td><td>Ворошиловский, Первомайский, Пролетарский, Железнодорожный</td><td>249 ₽</td><td>3 500 ₽</td></tr>
+          <tr><td><span class="zone">C</span></td><td>Советский, Александровка, окраины · только окно 18:00–20:00</td><td>349 ₽</td><td>5 000 ₽</td></tr>
+          <tr><td><span class="zone zone--muted">П</span></td><td>Батайск, Аксай, Чалтырь — по согласованию</td><td>+100 ₽ к тарифу</td><td>—</td></tr>
+          <tr><td><span class="zone zone--muted">С</span></td><td>Самовывоз с кухни, 18:00–20:00</td><td>0 ₽</td><td>скидка 100 ₽</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">В «Пробный ужин» и набор на 5 ужинов доставка уже включена.</p>
+  </div>
+</section>
+
+<!-- QUALITY -->
+<section class="section section--cream" id="quality">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Наши обещания</p>
+      <h2>Свежесть и точность — под контролем</h2>
+    </div>
+    <div class="promises">
+      <article><h3>Проверка продуктов</h3><p>Каждая поставка проверяется при приёмке: срок годности, внешний вид, температура. Продукт с нарушением в набор не попадает.</p></article>
+      <article><h3>Двойная сборка</h3><p>Чек-лист на каждый набор, перепроверка вторым сотрудником и фото набора перед отправкой.</p></article>
+      <article><h3>Вы всегда в курсе</h3><p>Сообщения: заказ принят, набор собран, курьер выехал, заказ доставлен.</p></article>
+      <article><h3>Быстро решаем проблемы</h3><p>Ответ на жалобу — в течение 30 минут в рабочее время, решение — в течение 24 часов. Довезём недостающее или вернём деньги.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- RULES -->
+<section class="section" id="rules">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Оплата, отмена, возврат</p>
+      <h2>Правила — до оплаты, а не после</h2>
+    </div>
+    <div class="table-wrap">
+      <table class="rules">
+        <thead><tr><th>Ситуация</th><th>Условие</th><th>Деньги</th></tr></thead>
+        <tbody>
+          <tr><td>Оплата онлайн</td><td>Картой или по ссылке при заказе</td><td>100% предоплата, чек на e-mail</td></tr>
+          <tr><td>Оплата при получении</td><td>Картой или наличными курьеру</td><td>По факту</td></tr>
+          <tr><td>Отмена до 18:00 накануне</td><td>По любой причине</td><td>Возврат 100% за 1–3 дня</td></tr>
+          <tr><td>Отмена после 18:00 накануне</td><td>Продукты уже закуплены</td><td>Возврат 50%</td></tr>
+          <tr><td>Отмена в день доставки</td><td>До начала сборки</td><td>Перенос на другой день или бонус 30%</td></tr>
+          <tr><td>Перенос даты</td><td>Не позднее 18:00 накануне</td><td>Без доплаты, один раз в пределах 7 дней</td></tr>
+          <tr><td>Претензия по качеству</td><td>Фото и описание в течение 24 часов</td><td>Возврат за позицию или за заказ</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section--cream" id="faq">
+  <div class="wrap faq">
+    <div class="head">
+      <p class="eyebrow">Вопросы</p>
+      <h2>Частые вопросы</h2>
+    </div>
+    <div class="faq__list">
+      <details><summary>Сколько хранятся блюда?</summary><p>До 72 часов при температуре +2…+6 °C — в зависимости от блюда. Точная дата «употребить до» указана на каждом контейнере.</p></details>
+      <details><summary>Почему набор на 5 ужинов везут дважды?</summary><p>Чтобы четвёртый и пятый ужины были свежими. Первая доставка — 3 ужина, вторая — 2 ужина на третий вечер. Обе доставки входят в цену.</p></details>
+      <details><summary>Можно ли исключить продукты?</summary><p>Да. Отметьте аллергию при заказе — блюдо заменим и укажем это на наклейке. Доступны замены «без свинины», «без острого», «без лактозы» в рамках меню недели. Не более двух исключений, заявка — не позднее чем за 24 часа до доставки.</p></details>
+      <details><summary>До какого времени нужно заказать?</summary><p>До 18:00 дня, предшествующего доставке. Позже — только при наличии свободного слота и с подтверждением менеджера.</p></details>
+      <details><summary>Нужна ли подписка?</summary><p>Нет. Любой набор можно купить разово. Подписка даёт −5% и закреплённое окно, её можно поставить на паузу или отменить в любой момент.</p></details>
+      <details><summary>Можно ли заказать ужины в подарок?</summary><p>Да, на адрес получателя. Оплата только онлайн, получателю придут уведомления о доставке.</p></details>
+      <details><summary>Делаете ли детские порции?</summary><p>На старте нет — предлагаем наборы на 2, 3 или 4 порции. Можно добавить порции к набору.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap cta__in">
+    <h2>Ужин без хлопот: не думайте, что готовить</h2>
+    <p>Соберите первый набор за две минуты — без регистрации.</p>
+    <a href="#order" class="btn btn--light" data-open-order>Собрать набор</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a href="#top" class="brand brand--light"><span class="brand__dot" aria-hidden="true"></span><span>Обед вовремя</span></a>
+      <p>Готовые ужины на 2–5 дней с доставкой по Ростову-на-Дону.</p>
+    </div>
+    <div>
+      <h4>Заказ</h4>
+      <p>Сайт, Telegram, WhatsApp, телефон<br>Поддержка: 10:00–21:00<br>Вне рабочего времени ответим до 10:00</p>
+    </div>
+    <div>
+      <h4>Доставка</h4>
+      <p>Вторник–суббота<br>18:00–20:00 · 20:00–22:00</p>
+    </div>
+  </div>
+  <div class="wrap foot__legal">Учебный проект «Обед вовремя», Ростов-на-Дону, 2026. Цены и условия — рабочие гипотезы проекта.</div>
+</footer>
+
+<!-- ORDER DIALOG -->
+<div class="order" id="order" role="dialog" aria-modal="true" aria-labelledby="order-title" hidden>
+  <div class="order__panel">
+    <div class="order__head">
+      <h2 id="order-title">Оформление заказа</h2>
+      <button class="order__close" aria-label="Закрыть" data-close-order>×</button>
+    </div>
+    <ol class="progress" aria-label="Шаги оформления">
+      <li class="is-on">Набор</li><li>Меню</li><li>Дата</li><li>Адрес</li><li>Оплата</li>
+    </ol>
+
+    <form id="orderForm" novalidate>
+      <!-- step 1 -->
+      <fieldset class="step is-on" data-step="1">
+        <legend>Формат и порции</legend>
+        <div class="opt-grid" id="planOpts"></div>
+        <div class="field-row">
+          <span class="label">Человек</span>
+          <div class="seg" id="personsSeg">
+            <label><input type="radio" name="persons" value="2" checked><span>2</span></label>
+            <label><input type="radio" name="persons" value="3"><span>3</span></label>
+            <label><input type="radio" name="persons" value="4"><span>4</span></label>
+          </div>
+        </div>
+        <label class="check"><input type="checkbox" name="subscribe" id="subscribe"><span>Подписка «Каждую неделю» −5%</span></label>
+        <p class="hint" id="trialHint" hidden>«Пробный ужин» всегда на 2 человек и не участвует в подписке.</p>
+      </fieldset>
+
+      <!-- step 2 -->
+      <fieldset class="step" data-step="2">
+        <legend>Меню недели</legend>
+        <p class="hint" id="menuHint"></p>
+        <div id="menuList" class="mlist"></div>
+      </fieldset>
+
+      <!-- step 3 -->
+      <fieldset class="step" data-step="3">
+        <legend>Дата и окно доставки</legend>
+        <div class="field">
+          <label for="zone" class="label">Зона доставки</label>
+          <select id="zone" name="zone">
+            <option value="A">A — Кировский, Ленинский, Октябрьский</option>
+            <option value="B">B — Ворошиловский, Первомайский, Пролетарский, Железнодорожный</option>
+            <option value="C">C — Советский, Александровка, окраины</option>
+            <option value="P">Пригород — Батайск, Аксай, Чалтырь</option>
+            <option value="S">Самовывоз с кухни</option>
+          </select>
+        </div>
+        <span class="label">День доставки</span>
+        <div class="days" id="days"></div>
+        <p class="hint hint--accent" id="wave2" hidden></p>
+        <span class="label">Окно</span>
+        <div class="seg" id="slotSeg">
+          <label><input type="radio" name="slot" value="18:00–20:00" checked><span>18:00–20:00</span></label>
+          <label id="slot2"><input type="radio" name="slot" value="20:00–22:00"><span>20:00–22:00</span></label>
+        </div>
+        <p class="hint" id="slotHint"></p>
+      </fieldset>
+
+      <!-- step 4 -->
+      <fieldset class="step" data-step="4">
+        <legend>Адрес и контакты</legend>
+        <div class="field" id="addrField"><label class="label" for="addr">Адрес</label><input id="addr" name="addr" autocomplete="street-address" placeholder="Улица, дом"></div>
+        <div class="grid3" id="addrExtra">
+          <div class="field"><label class="label" for="flat">Квартира</label><input id="flat" name="flat"></div>
+          <div class="field"><label class="label" for="floor">Этаж</label><input id="floor" name="floor" inputmode="numeric"></div>
+          <div class="field"><label class="label" for="code">Домофон</label><input id="code" name="code"></div>
+        </div>
+        <div class="grid2">
+          <div class="field"><label class="label" for="name">Имя</label><input id="name" name="name" autocomplete="name" required></div>
+          <div class="field"><label class="label" for="phone">Телефон</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7" required></div>
+        </div>
+        <div class="field"><label class="label" for="comment">Комментарий курьеру</label><input id="comment" name="comment"></div>
+        <label class="check"><input type="checkbox" id="hasAllergy"><span>Есть аллергии или исключения</span></label>
+        <div class="field" id="allergyField" hidden><label class="label" for="allergy">Что исключить (не более 2 позиций)</label><input id="allergy" name="allergy" placeholder="например: орехи, лактоза"></div>
+        <p class="error" id="err4" role="alert"></p>
+      </fieldset>
+
+      <!-- step 5 -->
+      <fieldset class="step" data-step="5">
+        <legend>Оплата и подтверждение</legend>
+        <div class="seg seg--wide">
+          <label><input type="radio" name="pay" value="Онлайн" checked><span>Онлайн</span></label>
+          <label><input type="radio" name="pay" value="При получении"><span>При получении</span></label>
+        </div>
+        <div class="summary" id="summary"></div>
+        <label class="check"><input type="checkbox" id="agree"><span>Согласен с условиями доставки, отмены и возврата</span></label>
+        <p class="error" id="err5" role="alert"></p>
+      </fieldset>
+
+      <!-- done -->
+      <div class="step done" data-step="6">
+        <div class="done__mark" aria-hidden="true">✓</div>
+        <h3>Заказ принят</h3>
+        <p id="doneText"></p>
+        <div class="summary" id="doneSummary"></div>
+        <button type="button" class="btn btn--block" data-close-order>Готово</button>
+      </div>
+
+      <div class="order__foot" id="orderFoot">
+        <div class="total"><span>Итого</span><b id="total">—</b><small id="perTotal"></small></div>
+        <div class="order__btns">
+          <button type="button" class="btn btn--ghost" id="back">Назад</button>
+          <button type="button" class="btn" id="next">Далее</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
