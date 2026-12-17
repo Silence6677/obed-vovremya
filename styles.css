@@ -296,3 +296,7 @@ legend{float:left; width:100%}
 legend + *{clear:both}
 .step > legend + *{clear:both}
 @media (max-width:600px){ .persons span{width:100%; margin-bottom:4px} .brand{font-size:1.1rem} }
+
+.card{overflow:hidden}
+.card__img{margin:-30px -28px 22px; width:calc(100% + 56px); max-width:none; aspect-ratio:16/9; object-fit:cover}
+.card--main .card__img{margin:-30px -28px 22px}
