@@ -390,3 +390,7 @@ legend + *{clear:both}
 .opt__price s{color:var(--muted); font-weight:500; font-size:.85em; margin-right:4px}
 @media (max-width:760px){.hide-sm{display:none} .annbar__in{flex-wrap:nowrap; padding:7px 0} .annbar__txt{display:none} .annbar__in::after{content:"· до 31 декабря"; opacity:.85}}
 @media (max-width:760px){.annbar a{order:3} .annbar__in::after{order:2}}
+.review__who{display:flex; align-items:center; gap:12px}
+.review__who b{display:block; color:var(--ink); font-size:.98rem}
+.review__who small{color:var(--muted); font-size:.85rem}
+.review__ava{flex:none; width:44px; height:44px; border-radius:50%; background:var(--terra); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:.95rem}
