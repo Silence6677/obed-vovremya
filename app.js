@@ -52,7 +52,7 @@
         reveal.unobserve(entry.target);
       });
     }, { threshold: 0.12 });
-    $$(".promo, .value__grid article, .cards .card, .menu .dish, .steps li, .promises article, .contact-card").forEach(function (block) {
+    $$(".promo, .value__grid article, .cards .card, .menu .dish, .steps li, .promises article, .contact-card, .cook").forEach(function (block) {
       reveal.observe(block);
     });
   }
