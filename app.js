@@ -21,6 +21,8 @@
     soup: { name: "Тыквенный суп-пюре", group: "long", img: "img/soup.webp" },
     veg: { name: "Запечённые овощи в томатном соусе", group: "long", img: "img/veg.webp" }
   };
+  // Вставьте сюда адрес веб-приложения Google Apps Script (см. google-sheets/README.md)
+  var SHEET_URL = "";
   var ORDERS = [];
   var GROUP_LABEL = { short: "до 24 ч", mid: "до 48 ч", long: "до 72 ч" };
   var WEEK_MENU = ["fish", "chicken", "stew", "soup", "veg"]; // ужины 1–5
@@ -294,10 +296,26 @@
     // оформление
     var c = calc();
     var num = "ОВ-" + String(Date.now()).slice(-6);
-    $("#doneText").textContent = "Пример номера: " + num + ". Заказ не отправлен, оплата не списана.";
+    var v = function (id) { var e = $(id); return e ? e.value.trim() : ""; };
+    var payEl = $('input[name="pay"]:checked');
+    var order = {
+      num: num, plan: state.plan, persons: c.persons, total: c.total,
+      day: state.day.toLocaleDateString("ru-RU"), slot: state.slot, zone: state.zone,
+      addr: [v("#addr"), v("#flat") && "кв. " + v("#flat"), v("#floor") && "эт. " + v("#floor"), v("#code") && "домофон " + v("#code")].filter(Boolean).join(", "),
+      name: v("#name"), phone: v("#phone"), comment: v("#comment"),
+      pay: payEl ? payEl.value : "", allergy: $("#hasAllergy").checked ? v("#allergy") : "",
+      website: v("#hp")
+    };
+    ORDERS.push(order);
+    var sent = false;
+    if (SHEET_URL) {
+      try {
+        fetch(SHEET_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(order) });
+        sent = true;
+      } catch (e) {}
+    }
+    $("#doneText").textContent = sent ? "Номер заказа: " + num + ". Мы свяжемся с вами для подтверждения." : "Пример номера: " + num + ". Заказ не отправлен, оплата не списана.";
     $("#doneSummary").innerHTML = summaryHTML(c, true);
-    ORDERS.push({ num: num, plan: state.plan, persons: c.persons, total: c.total, day: state.day.toISOString(), slot: state.slot, zone: state.zone });
-    // Здесь можно отправить заказ в Telegram-бот или сервис форм (fetch на ваш обработчик).
     state.step = 6; renderAll();
   });
   $("#back").addEventListener("click", function () { if (state.step > 1) { state.step--; renderAll(); } });
