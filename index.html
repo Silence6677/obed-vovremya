@@ -14,6 +14,7 @@
 <body>
 <a class="skip" href="#main">Перейти к содержанию</a>
 
+<div class="annbar" role="note"><div class="wrap annbar__in"><b>−20% на первый заказ</b><span class="annbar__txt">Акция к запуску до 31 декабря<span class="annbar__left" data-days-left></span></span><a href="#offer">Подробнее</a></div></div>
 <header class="top" id="top">
   <div class="wrap top__in">
     <a href="#top" class="brand" aria-label="Обед вовремя — на главную">
@@ -21,55 +22,60 @@
       <span>Обед вовремя</span>
     </a>
     <nav class="nav" aria-label="Основная навигация">
+      <a href="#offer">Скидка −20%</a>
       <a href="#sets">Наборы</a>
       <a href="#menu">Меню</a>
       <a href="#how">Как это работает</a>
       <a href="#delivery">Доставка</a>
       <a href="#faq">Вопросы</a>
-      <a href="#contacts">Контакты</a>
-    </nav>
-    <a href="#order" class="btn btn--sm" data-open-order>Заказать</a>
+          </nav>
+    <a href="#order" class="btn btn--sm" data-open-order>Заказать<span class="hide-sm"> −20%</span></a>
     <button class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
   </div>
 </header>
 
 <main id="main">
 
-<!-- HERO -->
+<!-- ===== A · ATTENTION ===== -->
 <section class="hero">
   <div class="wrap hero__grid">
     <div class="hero__text">
-      <p class="eyebrow">Ростов-на-Дону · ужины для пары и семьи</p>
-      <h1>Один заказ — ужины на&nbsp;2–3&nbsp;дня</h1>
-      <p class="lead">Вкусно, свежо, доставим вечером, когда вы дома. Не нужно думать, что приготовить, ехать за продуктами и стоять у плиты после работы.</p>
+      <p class="eyebrow eyebrow--pill">Первый заказ — со скидкой 20%</p>
+      <h1>Ужины на 3 дня вперёд. Первый заказ на&nbsp;<span class="hl">20%</span>&nbsp;дешевле</h1>
+      <p class="lead">Домашние ужины для пары и семьи с вечерней доставкой по Ростову-на-Дону. Не думайте, что приготовить, не стойте у плиты после работы.</p>
       <div class="hero__cta">
-        <a href="#order" class="btn" data-open-order>Собрать набор</a>
+        <a href="#order" class="btn btn--lg" data-open-order>Получить скидку 20%</a>
         <a href="#sets" class="btn btn--ghost">Посмотреть цены</a>
       </div>
+      <p class="hero__micro">Скидка применится автоматически при оформлении. Без регистрации и промокода.</p>
       <ul class="facts">
-        <li><b>от 350 ₽</b><span>за порцию</span></li>
+        <li><b>от 280 ₽</b><span>за порцию с первой скидкой</span></li>
         <li><b>18:00–22:00</b><span>вечерние окна по 2 часа</span></li>
         <li><b>вт–сб</b><span>дни доставки</span></li>
       </ul>
     </div>
     <figure class="hero__img">
       <img src="img/hero.webp" alt="Семейный ужин: тушёная говядина с гречкой, запечённые овощи, салат и контейнеры с готовыми блюдами" width="1238" height="929" fetchpriority="high">
+      <span class="hero__sticker" aria-hidden="true"><b>−20%</b><small>на первый заказ</small></span>
       <figcaption class="badge"><b>+2…+6 °C</b> везём в термосумке с хладагентом</figcaption>
     </figure>
   </div>
 </section>
 
-<section class="promo wrap" id="promo" aria-labelledby="promo-title">
-  <div class="promo__copy">
-    <span class="promo__eyebrow">Акция к запуску</span>
-    <h2 id="promo-title">Первое блюдо со скидкой <span>20%</span></h2>
-    <p>Начните ужин с тыквенного супа-пюре со сливками и тыквенными семечками.</p>
-    <a class="promo__link" href="#promo-dish">Посмотреть блюдо <span aria-hidden="true">↓</span></a>
-    <small>Демо-предложение. Скидка на суп, не на весь набор.</small>
-  </div>
-  <div class="promo__image">
-    <img src="img/soup.webp" alt="Тыквенный суп-пюре с семечками" width="1238" height="929">
-    <span class="promo__discount" aria-hidden="true">−20%</span>
+<!-- ===== I · INTEREST ===== -->
+<section class="section" id="pains">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Знакомо?</p>
+      <h2>Вечер после работы съедают одни и те же заботы</h2>
+    </div>
+    <div class="pains">
+      <article><h3>«Что приготовить?»</h3><p>Каждый день заново придумывать ужин на всю семью.</p></article>
+      <article><h3>Магазин после работы</h3><p>Очереди, пакеты и забытые продукты в списке.</p></article>
+      <article><h3>Час у плиты</h3><p>Готовка и посуда вместо отдыха с близкими.</p></article>
+      <article><h3>Доставка на один раз</h3><p>Каждый вечер новый заказ, ожидание и лишние траты.</p></article>
+    </div>
+    <p class="pains__answer">«Обед вовремя» закрывает ужины на 2–5 дней одним заказом.</p>
   </div>
 </section>
 
@@ -97,79 +103,24 @@
   </div>
 </section>
 
-<!-- SETS -->
-<section class="section" id="sets">
+<!-- HOW -->
+<section class="section section--cream" id="how">
   <div class="wrap">
     <div class="head">
-      <p class="eyebrow">Наборы и цены</p>
-      <h2>Выберите, сколько дней закрыть</h2>
-      <p class="sub">Все наборы — готовые ужины в маркированных контейнерах. Порция — один ужин на одного человека.</p>
+      <p class="eyebrow">Как это работает</p>
+      <h2>От заказа до ужина — пять шагов</h2>
     </div>
-
-    <div class="persons" role="radiogroup" aria-label="Сколько человек ужинает">
-      <span>Сколько человек ужинает:</span>
-      <button role="radio" aria-checked="true" data-persons="2">2</button>
-      <button role="radio" aria-checked="false" data-persons="3">3</button>
-      <button role="radio" aria-checked="false" data-persons="4">4</button>
-    </div>
-
-    <div class="cards">
-      <article class="card" data-plan="trial">
-        <img class="card__img" src="img/soup.webp" alt="Тыквенный суп-пюре" width="1238" height="929">
-        <p class="card__tag">Чтобы попробовать</p>
-        <h3>Пробный ужин</h3>
-        <p class="card__meta">2 ужина × 2 порции · 1 доставка</p>
-        <p class="price"><span data-price>1 400 ₽</span></p>
-        <p class="per"><span data-per>350 ₽</span> за порцию · доставка включена</p>
-        <ul class="ticks">
-          <li>Ужин в вечер доставки и на следующий день</li>
-          <li>Фиксированное меню недели</li>
-          <li>Замена блюда при аллергии</li>
-        </ul>
-        <p class="card__note" data-note>Набор рассчитан на 2 человек</p>
-        <button class="btn btn--ghost btn--block" data-order-plan="trial">Заказать</button>
-      </article>
-
-      <article class="card card--main" data-plan="d3">
-        <img class="card__img" src="img/stew.webp" alt="Тушёная говядина с овощами" width="1238" height="929">
-        <p class="card__tag card__tag--accent">Главный набор</p>
-        <h3>Неделя ужинов · 3&nbsp;дня</h3>
-        <p class="card__meta"><span data-portions>6</span> порций · 1 доставка</p>
-        <p class="price"><span data-price>2 300 ₽</span></p>
-        <p class="per"><span data-per>383 ₽</span> за порцию · доставка по тарифу зоны</p>
-        <ul class="ticks">
-          <li>Вечер доставки и ещё 2 дня</li>
-          <li>1 замена блюда из меню недели</li>
-          <li>Можно оформить подписку −5%</li>
-        </ul>
-        <p class="card__note">Бесплатная доставка от 3 000 ₽ в зоне A</p>
-        <button class="btn btn--block" data-order-plan="d3">Заказать</button>
-      </article>
-
-      <article class="card" data-plan="d5">
-        <img class="card__img" src="img/hero.webp" alt="Стол с ужинами на несколько дней" width="1238" height="929">
-        <p class="card__tag">Вся рабочая неделя</p>
-        <h3>Неделя ужинов · 5&nbsp;дней</h3>
-        <p class="card__meta"><span data-portions>10</span> порций · 2 доставки (3 + 2)</p>
-        <p class="price"><span data-price>4 500 ₽</span></p>
-        <p class="per"><span data-per>450 ₽</span> за порцию · обе доставки включены</p>
-        <ul class="ticks">
-          <li>Волна 1: 3 ужина, волна 2: 2 ужина на третий вечер</li>
-          <li>2 замены — по одной в каждой волне</li>
-          <li>Можно оформить подписку −5%</li>
-        </ul>
-        <p class="card__note">Состав второй волны можно изменить до 12:00 дня её доставки</p>
-        <button class="btn btn--ghost btn--block" data-order-plan="d5">Заказать</button>
-      </article>
-    </div>
-
-    <div class="sub-box">
-      <div>
-        <h3>Подписка «Каждую неделю»</h3>
-        <p>Тот же набор на 3 или 5 ужинов по графику: −5% к цене, закреплённый день (вторник или четверг) и окно доставки. Оплата за каждую неделю отдельно, пауза и отмена — в любой момент без штрафа.</p>
-      </div>
-      <p class="sub-box__hint">Предлагаем подписку после первого удачного заказа — сначала попробуйте.</p>
-    </div>
+    <ol class="steps">
+      <li><b>Выберите набор</b><span>Формат и число порций — 2, 3 или 4. Сразу видна цена за порцию.</span></li>
+      <li><b>Посмотрите меню недели</b><span>Состав, КБЖУ и срок хранения. Замените блюдо, если нужно.</span></li>
+      <li><b>Выберите день и окно</b><span>Вторник–суббота, 18:00–20:00 или 20:00–22:00. Заказ — до 18:00 накануне.</span></li>
+      <li><b>Получите подтверждение</b><span>В течение 15 минут в рабочее время: состав, сумма, адрес и окно.</span></li>
+      <li><b>Ужинайте</b><span>Курьер предупредит за 15 минут. Набор проверим при вас — это займёт 5 минут.</span></li>
+    </ol>
+    <figure class="how__img">
+      <img src="img/pack.webp" alt="Термосумка с герметичными контейнерами и хладагентом" width="1238" height="929">
+      <figcaption>Герметичные контейнеры, термосумка с хладагентом и карточка набора с порядком ужинов и инструкцией по разогреву.</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -203,6 +154,7 @@
   </div>
 </section>
 
+<!-- ===== D · DESIRE ===== -->
 <!-- MENU -->
 <section class="section" id="menu">
   <div class="wrap">
@@ -218,7 +170,7 @@
       </article>
       <article class="dish" id="promo-dish">
         <img src="img/soup.webp" alt="Тыквенный суп-пюре" width="1238" height="929">
-        <div class="dish__body"><span class="chip chip--long">до 72 ч</span> <span class="chip chip--short">Акция −20%</span><h3>Тыквенный суп-пюре</h3><p>Нежный суп со сливками и семечками. Разогреть 3 минуты.</p></div>
+        <div class="dish__body"><span class="chip chip--long">до 72 ч</span><h3>Тыквенный суп-пюре</h3><p>Нежный суп со сливками и семечками. Разогреть 3 минуты.</p></div>
       </article>
       <article class="dish">
         <img src="img/veg.webp" alt="Запечённые баклажаны, перец и кабачки в томатном соусе" width="1238" height="929">
@@ -241,24 +193,147 @@
   </div>
 </section>
 
-<!-- HOW -->
-<section class="section section--cream" id="how">
+<section class="section section--cream" id="cooks">
   <div class="wrap">
     <div class="head">
-      <p class="eyebrow">Как это работает</p>
-      <h2>От заказа до ужина — пять шагов</h2>
+      <p class="eyebrow">Кто готовит</p>
+      <h2>Наши повара</h2>
     </div>
-    <ol class="steps">
-      <li><b>Выберите набор</b><span>Формат и число порций — 2, 3 или 4. Сразу видна цена за порцию.</span></li>
-      <li><b>Посмотрите меню недели</b><span>Состав, КБЖУ и срок хранения. Замените блюдо, если нужно.</span></li>
-      <li><b>Выберите день и окно</b><span>Вторник–суббота, 18:00–20:00 или 20:00–22:00. Заказ — до 18:00 накануне.</span></li>
-      <li><b>Получите подтверждение</b><span>В течение 15 минут в рабочее время: состав, сумма, адрес и окно.</span></li>
-      <li><b>Ужинайте</b><span>Курьер предупредит за 15 минут. Набор проверим при вас — это займёт 5 минут.</span></li>
-    </ol>
-    <figure class="how__img">
-      <img src="img/pack.webp" alt="Термосумка с герметичными контейнерами и хладагентом" width="1238" height="929">
-      <figcaption>Герметичные контейнеры, термосумка с хладагентом и карточка набора с порядком ужинов и инструкцией по разогреву.</figcaption>
-    </figure>
+    <div class="cooks">
+      <figure class="cook"><img src="img/cook1.webp" alt="Повар раскладывает рагу по контейнерам" loading="lazy" width="800" height="600"><figcaption><strong>Андрей, шеф-повар</strong><span>Горячие блюда и рагу</span></figcaption></figure>
+      <figure class="cook"><img src="img/cook2.webp" alt="Повар фасует свежий салат" loading="lazy" width="800" height="600"><figcaption><strong>Марина, повар-технолог</strong><span>Салаты и холодные закуски</span></figcaption></figure>
+      <figure class="cook"><img src="img/cook3.webp" alt="Повар с подносом запечённой курицы" loading="lazy" width="800" height="600"><figcaption><strong>Ирина, повар</strong><span>Запечённые блюда и гарниры</span></figcaption></figure>
+    </div>
+    <p class="cooks__note">Имена и фотографии условные, сгенерированы для демонстрации.</p>
+  </div>
+</section>
+
+<section class="section" id="quality">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Наши обещания</p>
+      <h2>Свежесть и точность — под контролем</h2>
+    </div>
+    <div class="promises">
+      <article><h3>Проверка продуктов</h3><p>Каждая поставка проверяется при приёмке: срок годности, внешний вид, температура. Продукт с нарушением в набор не попадает.</p></article>
+      <article><h3>Двойная сборка</h3><p>Чек-лист на каждый набор, перепроверка вторым сотрудником и фото набора перед отправкой.</p></article>
+      <article><h3>Вы всегда в курсе</h3><p>Сообщения: заказ принят, набор собран, курьер выехал, заказ доставлен.</p></article>
+      <article><h3>Быстро решаем проблемы</h3><p>Ответ на жалобу — в течение 30 минут в рабочее время, решение — в течение 24 часов. Довезём недостающее или вернём деньги.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--cream" id="reviews">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Отзывы</p>
+      <h2>Что говорят после первого заказа</h2>
+    </div>
+    <div class="reviews">
+      <blockquote class="review"><p>«Заказали набор на 3 дня со скидкой, чтобы попробовать. Теперь берём каждую неделю: вечером просто греем ужин и отдыхаем».</p><footer>Анна, Нахичевань · семья из 3 человек</footer></blockquote>
+      <blockquote class="review"><p>«Курьер приехал ровно в окно, всё холодное, на каждом контейнере дата. Рыба и рагу — как дома».</p><footer>Дмитрий, ЗЖМ · ужинаем вдвоём</footer></blockquote>
+      <blockquote class="review"><p>«Удобно, что пять ужинов везут в два захода: четвёртый день такой же свежий, как первый».</p><footer>Ольга, Ворошиловский · семья из 4 человек</footer></blockquote>
+    </div>
+    <p class="cooks__note">Отзывы условные, приведены для демонстрации.</p>
+  </div>
+</section>
+
+<!-- SETS -->
+<section class="section" id="sets">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Наборы и цены</p>
+      <h2>Выберите набор — первый со скидкой 20%</h2>
+      <p class="sub">Все наборы — готовые ужины в маркированных контейнерах. Порция — один ужин на одного человека.</p>
+    </div>
+
+    <div class="persons" role="radiogroup" aria-label="Сколько человек ужинает">
+      <span>Сколько человек ужинает:</span>
+      <button role="radio" aria-checked="true" data-persons="2">2</button>
+      <button role="radio" aria-checked="false" data-persons="3">3</button>
+      <button role="radio" aria-checked="false" data-persons="4">4</button>
+    </div>
+
+    <div class="cards">
+      <article class="card" data-plan="trial">
+        <img class="card__img" src="img/soup.webp" alt="Тыквенный суп-пюре" width="1238" height="929">
+        <p class="card__tag">Чтобы попробовать</p><span class="card__off">−20%</span>
+        <h3>Пробный ужин</h3>
+        <p class="card__meta">2 ужина × 2 порции · 1 доставка</p>
+        <p class="price"><s data-old>1 400 ₽</s> <span data-price>1 120 ₽</span></p>
+        <p class="per"><span data-per>280 ₽</span> за порцию в первом заказе · доставка включена</p>
+        <ul class="ticks">
+          <li>Ужин в вечер доставки и на следующий день</li>
+          <li>Фиксированное меню недели</li>
+          <li>Замена блюда при аллергии</li>
+        </ul>
+        <p class="card__note" data-note>Набор рассчитан на 2 человек</p>
+        <button class="btn btn--ghost btn--block" data-order-plan="trial">Заказать со скидкой</button>
+      </article>
+
+      <article class="card card--main" data-plan="d3">
+        <img class="card__img" src="img/stew.webp" alt="Тушёная говядина с овощами" width="1238" height="929">
+        <p class="card__tag card__tag--accent">Главный набор</p><span class="card__off">−20%</span>
+        <h3>Неделя ужинов · 3&nbsp;дня</h3>
+        <p class="card__meta"><span data-portions>6</span> порций · 1 доставка</p>
+        <p class="price"><s data-old>2 300 ₽</s> <span data-price>1 840 ₽</span></p>
+        <p class="per"><span data-per>383 ₽</span> за порцию в первом заказе · доставка по тарифу зоны</p>
+        <ul class="ticks">
+          <li>Вечер доставки и ещё 2 дня</li>
+          <li>1 замена блюда из меню недели</li>
+          <li>Можно оформить подписку −5%</li>
+        </ul>
+        <p class="card__note">Бесплатная доставка от 3 000 ₽ в зоне A</p>
+        <button class="btn btn--block" data-order-plan="d3">Заказать со скидкой</button>
+      </article>
+
+      <article class="card" data-plan="d5">
+        <img class="card__img" src="img/hero.webp" alt="Стол с ужинами на несколько дней" width="1238" height="929">
+        <p class="card__tag">Вся рабочая неделя</p><span class="card__off">−20%</span>
+        <h3>Неделя ужинов · 5&nbsp;дней</h3>
+        <p class="card__meta"><span data-portions>10</span> порций · 2 доставки (3 + 2)</p>
+        <p class="price"><s data-old>4 500 ₽</s> <span data-price>3 600 ₽</span></p>
+        <p class="per"><span data-per>450 ₽</span> за порцию · обе доставки включены</p>
+        <ul class="ticks">
+          <li>Волна 1: 3 ужина, волна 2: 2 ужина на третий вечер</li>
+          <li>2 замены — по одной в каждой волне</li>
+          <li>Можно оформить подписку −5%</li>
+        </ul>
+        <p class="card__note">Состав второй волны можно изменить до 12:00 дня её доставки</p>
+        <button class="btn btn--ghost btn--block" data-order-plan="d5">Заказать со скидкой</button>
+      </article>
+    </div>
+
+    <div class="sub-box">
+      <div>
+        <h3>Подписка «Каждую неделю»</h3>
+        <p>Тот же набор на 3 или 5 ужинов по графику: −5% к цене, закреплённый день (вторник или четверг) и окно доставки. Оплата за каждую неделю отдельно, пауза и отмена — в любой момент без штрафа.</p>
+      </div>
+      <p class="sub-box__hint">Предлагаем подписку после первого удачного заказа — сначала попробуйте.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACTION · OFFER ===== -->
+<section class="section offer-sec" id="offer">
+  <div class="wrap">
+    <div class="offer">
+      <div class="offer__big" aria-hidden="true"><span>−20%</span><small>на первый заказ</small></div>
+      <div class="offer__copy">
+        <p class="eyebrow eyebrow--light">Акция к запуску</p>
+        <h2>Попробуйте ужины со скидкой 20% на весь первый набор</h2>
+        <ul class="offer__list">
+          <li>Скидка на любой набор: пробный, 3 или 5 дней</li>
+          <li>Применяется автоматически при оформлении</li>
+          <li>Не нравится первый ужин — вернём деньги за набор</li>
+        </ul>
+        <div class="offer__cta">
+          <a href="#order" class="btn btn--light btn--lg" data-open-order>Забрать скидку 20%</a>
+          <p class="offer__timer">До конца акции: <b data-days-left-big>—</b></p>
+        </div>
+        <small class="offer__terms">Скидка на стоимость набора, без доставки. Не суммируется с подпиской. Один раз на телефон и адрес. Демо-условия учебного проекта.</small>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -286,39 +361,8 @@
   </div>
 </section>
 
-<!-- QUALITY -->
-<section class="section" id="cooks">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">Кто готовит</p>
-      <h2>Наши повара</h2>
-    </div>
-    <div class="cooks">
-      <figure class="cook"><img src="img/cook1.webp" alt="Повар раскладывает рагу по контейнерам" loading="lazy" width="800" height="600"><figcaption><strong>Андрей, шеф-повар</strong><span>Горячие блюда и рагу</span></figcaption></figure>
-      <figure class="cook"><img src="img/cook2.webp" alt="Повар фасует свежий салат" loading="lazy" width="800" height="600"><figcaption><strong>Марина, повар-технолог</strong><span>Салаты и холодные закуски</span></figcaption></figure>
-      <figure class="cook"><img src="img/cook3.webp" alt="Повар с подносом запечённой курицы" loading="lazy" width="800" height="600"><figcaption><strong>Ирина, повар</strong><span>Запечённые блюда и гарниры</span></figcaption></figure>
-    </div>
-    <p class="cooks__note">Имена и фотографии условные, сгенерированы для демонстрации.</p>
-  </div>
-</section>
-
-<section class="section section--cream" id="quality">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">Наши обещания</p>
-      <h2>Свежесть и точность — под контролем</h2>
-    </div>
-    <div class="promises">
-      <article><h3>Проверка продуктов</h3><p>Каждая поставка проверяется при приёмке: срок годности, внешний вид, температура. Продукт с нарушением в набор не попадает.</p></article>
-      <article><h3>Двойная сборка</h3><p>Чек-лист на каждый набор, перепроверка вторым сотрудником и фото набора перед отправкой.</p></article>
-      <article><h3>Вы всегда в курсе</h3><p>Сообщения: заказ принят, набор собран, курьер выехал, заказ доставлен.</p></article>
-      <article><h3>Быстро решаем проблемы</h3><p>Ответ на жалобу — в течение 30 минут в рабочее время, решение — в течение 24 часов. Довезём недостающее или вернём деньги.</p></article>
-    </div>
-  </div>
-</section>
-
 <!-- RULES -->
-<section class="section" id="rules">
+<section class="section section--cream" id="rules">
   <div class="wrap">
     <div class="head">
       <p class="eyebrow">Оплата, отмена, возврат</p>
@@ -342,13 +386,14 @@
 </section>
 
 <!-- FAQ -->
-<section class="section section--cream" id="faq">
+<section class="section" id="faq">
   <div class="wrap faq">
     <div class="head">
       <p class="eyebrow">Вопросы</p>
       <h2>Частые вопросы</h2>
     </div>
     <div class="faq__list">
+      <details open><summary>Как получить скидку 20% на первый заказ?</summary><p>Просто оформите первый заказ на сайте: скидка 20% на стоимость набора применится автоматически. Промокод не нужен. Скидка действует один раз на телефон и адрес и не суммируется с подпиской.</p></details>
       <details><summary>Сколько хранятся блюда?</summary><p>До 72 часов при температуре +2…+6 °C — в зависимости от блюда. Точная дата «употребить до» указана на каждом контейнере.</p></details>
       <details><summary>Почему набор на 5 ужинов везут дважды?</summary><p>Чтобы четвёртый и пятый ужины были свежими. Первая доставка — 3 ужина, вторая — 2 ужина на третий вечер. Обе доставки входят в цену.</p></details>
       <details><summary>Можно ли исключить продукты?</summary><p>Да. Отметьте аллергию при заказе — блюдо заменим и укажем это на наклейке. Доступны замены «без свинины», «без острого», «без лактозы» в рамках меню недели. Не более двух исключений, заявка — не позднее чем за 24 часа до доставки.</p></details>
@@ -360,14 +405,17 @@
   </div>
 </section>
 
-<!-- CTA -->
+<!-- ===== A · ACTION · FINAL ===== -->
 <section class="cta">
   <div class="wrap cta__in">
-    <h2>Ужин без хлопот: не думайте, что готовить</h2>
-    <p>Соберите первый набор за две минуты — без регистрации.</p>
-    <a href="#order" class="btn btn--light" data-open-order>Собрать набор</a>
+    <p class="cta__badge">−20% на первый заказ</p>
+    <h2>Освободите вечера уже на этой неделе</h2>
+    <p>Соберите первый набор за две минуты — скидка 20% применится автоматически.</p>
+    <a href="#order" class="btn btn--light btn--lg" data-open-order>Заказать со скидкой 20%</a>
   </div>
 </section>
+
+<div class="mbar" aria-hidden="false"><span><b>−20%</b> на первый заказ</span><a href="#order" class="btn btn--sm" data-open-order>Заказать</a></div>
 
 </main>
 
@@ -414,7 +462,8 @@
             <label><input type="radio" name="persons" value="4"><span>4</span></label>
           </div>
         </div>
-        <label class="check"><input type="checkbox" name="subscribe" id="subscribe"><span>Подписка «Каждую неделю» −5%</span></label>
+        <label class="firstbox"><input type="checkbox" id="firstOrder" checked><span>Это мой первый заказ — скидка 20% на набор</span></label>
+        <label class="check"><input type="checkbox" name="subscribe" id="subscribe"><span>Подписка «Каждую неделю» −5% (не суммируется со скидкой на первый заказ)</span></label>
         <p class="hint" id="trialHint" hidden>«Пробный ужин» всегда на 2 человек и не участвует в подписке.</p>
       </fieldset>
 

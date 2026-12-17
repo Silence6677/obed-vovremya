@@ -24,6 +24,8 @@
   // Вставьте сюда адрес веб-приложения Google Apps Script (см. google-sheets/README.md)
   var SHEET_URL = "";
   var ORDERS = [];
+  var FIRST_OFF = 0.2; // скидка на первый заказ
+  var PROMO_END = new Date(2026, 11, 31, 23, 59, 59);
   var GROUP_LABEL = { short: "до 24 ч", mid: "до 48 ч", long: "до 72 ч" };
   var WEEK_MENU = ["fish", "chicken", "stew", "soup", "veg"]; // ужины 1–5
   var WD = ["Вс", "Пн", "Вт", "Ср", "Чт", "Пт", "Сб"];
@@ -57,14 +59,25 @@
     });
   }
 
+  // ---------- Сроки акции ----------
+  (function () {
+    var ms = PROMO_END - new Date();
+    var d = Math.max(0, Math.ceil(ms / 86400000));
+    var word = function (n) { var m10 = n % 10, m100 = n % 100; return m10 === 1 && m100 !== 11 ? "день" : m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14) ? "дня" : "дней"; };
+    var txt = ms > 0 ? (d <= 1 ? "последний день" : "осталось " + d + " " + word(d)) : "";
+    $$("[data-days-left]").forEach(function (e) { e.textContent = txt; });
+    $$("[data-days-left-big]").forEach(function (e) { e.textContent = ms > 0 ? (d <= 1 ? "последний день" : d + " " + word(d)) : "акция завершена"; });
+  })();
+
   // ---------- Карточки наборов: переключатель числа человек ----------
   var cardPersons = 2;
   function renderCards() {
     ["d3", "d5"].forEach(function (k) {
       var p = PLANS[k], card = $('.card[data-plan="' + k + '"]');
       var price = p.prices[cardPersons], portions = p.dinners * cardPersons;
-      $("[data-price]", card).textContent = rub(price);
-      $("[data-per]", card).textContent = rub(price / portions);
+      $("[data-old]", card).textContent = rub(price);
+      $("[data-price]", card).textContent = rub(price * (1 - FIRST_OFF));
+      $("[data-per]", card).textContent = rub(price * (1 - FIRST_OFF) / portions);
       $("[data-portions]", card).textContent = portions;
     });
   }
@@ -79,7 +92,7 @@
 
   // ---------- Оформление заказа ----------
   var dlg = $("#order"), form = $("#orderForm");
-  var state = { plan: "d3", persons: 2, sub: false, zone: "A", day: null, slot: "18:00–20:00", menu: WEEK_MENU.slice(), step: 1 };
+  var state = { plan: "d3", persons: 2, sub: false, zone: "A", day: null, slot: "18:00–20:00", menu: WEEK_MENU.slice(), step: 1, first: true };
 
   // Шаг 1: форматы
   $("#planOpts").innerHTML = Object.keys(PLANS).map(function (k) {
@@ -114,6 +127,7 @@
     $$('input[name="plan"]').forEach(function (i) { i.checked = i.value === state.plan; });
     $$('input[name="persons"]').forEach(function (i) { i.checked = +i.value === state.persons; });
     $("#subscribe").checked = state.sub && PLANS[state.plan].sub;
+    $("#firstOrder").checked = state.first;
     $("#zone").value = state.zone;
   }
 
@@ -127,6 +141,7 @@
     }
     if (t.name === "persons") state.persons = +t.value;
     if (t.id === "subscribe") state.sub = t.checked;
+    if (t.id === "firstOrder") state.first = t.checked;
     if (t.id === "zone") { state.zone = t.value; }
     if (t.name === "slot") state.slot = t.value;
     if (t.id === "hasAllergy") $("#allergyField").hidden = !t.checked;
@@ -139,18 +154,19 @@
     var p = PLANS[state.plan], z = ZONES[state.zone];
     var persons = p.fixedPersons || state.persons;
     var base = p.prices[persons];
-    var sub = p.sub && state.sub ? Math.round(base * 0.05) : 0;
-    var set = base - sub;
+    var first = state.first ? Math.round(base * FIRST_OFF) : 0;
+    var sub = !first && p.sub && state.sub ? Math.round(base * 0.05) : 0;
+    var set = base - sub - first;
     var pickup = z.pickup ? 100 : 0;
     var delivery = 0, deliveryText;
     if (z.pickup) { deliveryText = "самовывоз, 0 ₽"; }
     else if (state.zone === "P") { deliveryText = "по согласованию (+100 ₽ к тарифу)"; }
     else if (p.deliveryIncluded) { deliveryText = "включена"; }
-    else if (set >= z.free) { deliveryText = "бесплатно"; }
+    else if (base - sub >= z.free) { deliveryText = "бесплатно"; }
     else { delivery = z.fee; deliveryText = rub(z.fee); }
     var total = set - pickup + delivery;
     var portions = p.dinners * persons;
-    return { p: p, persons: persons, base: base, sub: sub, pickup: pickup, delivery: delivery, deliveryText: deliveryText, total: total, portions: portions };
+    return { p: p, persons: persons, base: base, sub: sub, first: first, pickup: pickup, delivery: delivery, deliveryText: deliveryText, total: total, portions: portions };
   }
 
   // ---------- Даты ----------
@@ -226,6 +242,7 @@
       ["Окно", state.slot + " · " + ZONES[state.zone].name],
       ["Стоимость набора", rub(c.base)]
     ];
+    if (c.first) rows.push(["Скидка на первый заказ 20%", "−" + rub(c.first)]);
     if (c.sub) rows.push(["Скидка подписки 5%", "−" + rub(c.sub)]);
     if (c.pickup) rows.push(["Скидка за самовывоз", "−" + rub(c.pickup)]);
     rows.push(["Доставка", c.deliveryText]);
@@ -248,7 +265,7 @@
     // опции и подписка
     Object.keys(PLANS).forEach(function (k) {
       var pr = PLANS[k].prices[PLANS[k].fixedPersons || state.persons];
-      $('[data-opt="' + k + '"]').textContent = rub(pr);
+      $('[data-opt="' + k + '"]').innerHTML = state.first ? "<s>" + rub(pr) + "</s> " + rub(pr * (1 - FIRST_OFF)) : rub(pr);
     });
     $$('input[name="persons"]').forEach(function (i) { i.disabled = state.plan === "trial" && i.value !== "2"; i.checked = +i.value === c.persons; });
     $("#subscribe").disabled = !p.sub;
@@ -267,7 +284,7 @@
     $("#back").style.visibility = state.step === 1 ? "hidden" : "visible";
     $("#next").textContent = state.step === 5 ? "Оформить" : "Далее";
     $("#total").textContent = rub(c.total);
-    $("#perTotal").textContent = rub(c.p.prices[c.persons] / c.portions) + " за порцию";
+    $("#perTotal").textContent = rub((c.base - c.first - c.sub) / c.portions) + " за порцию" + (c.first ? " · с учётом −20%" : "");
     if (state.step === 5) $("#summary").innerHTML = summaryHTML(c, true);
   }
 
@@ -299,7 +316,7 @@
     var v = function (id) { var e = $(id); return e ? e.value.trim() : ""; };
     var payEl = $('input[name="pay"]:checked');
     var order = {
-      num: num, plan: state.plan, persons: c.persons, total: c.total,
+      num: num, plan: state.plan, persons: c.persons, total: c.total, discount: c.first ? "Первый заказ −20% (−" + c.first + " ₽)" : (c.sub ? "Подписка −5%" : ""),
       day: state.day.toLocaleDateString("ru-RU"), slot: state.slot, zone: state.zone,
       addr: [v("#addr"), v("#flat") && "кв. " + v("#flat"), v("#floor") && "эт. " + v("#floor"), v("#code") && "домофон " + v("#code")].filter(Boolean).join(", "),
       name: v("#name"), phone: v("#phone"), comment: v("#comment"),

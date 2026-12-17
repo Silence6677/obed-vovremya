@@ -1,5 +1,5 @@
 var SHEET_NAME = 'Заказы';
-var HEADERS = ['Номер заказа','Дата и время','Набор','Человек','Сумма, ₽','День доставки','Окно','Зона','Адрес','Имя','Телефон','Оплата','Аллергии','Комментарий'];
+var HEADERS = ['Номер заказа','Дата и время','Набор','Человек','Сумма, ₽','День доставки','Окно','Зона','Адрес','Имя','Телефон','Оплата','Аллергии','Комментарий','Скидка'];
 var PLANS = {trial:'Пробный ужин',d3:'3 дня',d5:'5 дней'};
 
 function doPost(e) {
@@ -16,7 +16,7 @@ function doPost(e) {
       sh.setFrozenRows(1);
     }
     sh.appendRow([d.num, new Date(), PLANS[d.plan] || d.plan, d.persons, d.total, d.day, d.slot, d.zone,
-      d.addr, d.name, "'" + d.phone, d.pay, d.allergy, d.comment]);
+      d.addr, d.name, "'" + d.phone, d.pay, d.allergy, d.comment, d.discount || '']);
     return out('ok');
   } catch (err) {
     return out('error');
